@@ -1,0 +1,42 @@
+{
+  "rows": 1200,
+  "positive_rate": 0.5967,
+  "search_space": 5,
+  "trials": [
+    {
+      "name": "logistic-standard",
+      "cv_auc_mean": 0.8109,
+      "cv_auc_std": 0.0138
+    },
+    {
+      "name": "logistic-minmax",
+      "cv_auc_mean": 0.8105,
+      "cv_auc_std": 0.0131
+    },
+    {
+      "name": "forest-standard",
+      "cv_auc_mean": 0.7738,
+      "cv_auc_std": 0.0089
+    },
+    {
+      "name": "forest-minmax",
+      "cv_auc_mean": 0.7728,
+      "cv_auc_std": 0.0083
+    },
+    {
+      "name": "hist-gradient",
+      "cv_auc_mean": 0.7583,
+      "cv_auc_std": 0.0158
+    }
+  ],
+  "chosen": "logistic-standard",
+  "holdout": {
+    "roc_auc": 0.7859,
+    "accuracy": 0.7333,
+    "precision": 0.8235,
+    "recall": 0.7039,
+    "f1": 0.759,
+    "threshold": 0.63
+  },
+  "test_rows": 300
+}
